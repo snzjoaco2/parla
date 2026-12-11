@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#e0b6b6">
+  <meta name="description" content="Carta digital de Parla Pizza e Caffè en Río Cuarto. Desayunos, platos, pizzas, postres y bebidas.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Carta | Parla Pizza e Caffè, Río Cuarto">
+  <meta property="og:description" content="Consultá la carta de Parla Pizza e Caffè en Río Cuarto.">
+  <title>Carta | Parla Pizza e Caffè, Río Cuarto</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Parla Pizza e Caffè",
+    "servesCuisine": ["Pizza", "Café", "Cocina italiana"],
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Río Cuarto",
+      "addressRegion": "Córdoba",
+      "addressCountry": "AR"
+    },
+    "department": [
+      {
+        "@type": "Restaurant",
+        "name": "Parla Oeste",
+        "telephone": "+54 358 572-7282",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Diag. Cervantes 357",
+          "addressLocality": "Río Cuarto",
+          "addressRegion": "Córdoba",
+          "addressCountry": "AR"
+        }
+      },
+      {
+        "@type": "Restaurant",
+        "name": "Parla Mugnaini",
+        "telephone": "+54 358 548-0005",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Bv. Mugnaini 751",
+          "addressLocality": "Río Cuarto",
+          "addressRegion": "Córdoba",
+          "addressCountry": "AR"
+        }
+      }
+    ]
+  }
+  </script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#menu-main">Saltar a la carta</a>
+  <header id="inicio" class="site-header">
+    <p class="eyebrow">Río Cuarto · Córdoba</p>
+    <a class="wordmark" href="#inicio" aria-label="Parla, inicio">PARLA</a>
+    <p class="brand-subtitle">PIZZA E CAFFÈ <span aria-hidden="true">·</span> TRADIZIONALE</p>
+    <p class="brand-location">Río Cuarto</p>
+    <span class="header-ornament" aria-hidden="true"></span>
+  </header>
+
+  <section class="search-panel" aria-label="Buscar en la carta">
+    <label for="menu-search">¿Qué te gustaría pedir?</label>
+    <div class="search-control">
+      <span class="search-icon" aria-hidden="true">⌕</span>
+      <input id="menu-search" type="search" placeholder="Buscá un plato o ingrediente" autocomplete="off">
+      <button id="clear-search" class="clear-search" type="button" aria-label="Limpiar búsqueda" hidden>×</button>
+    </div>
+    <p id="menu-status" class="menu-status" role="status" aria-live="polite">Cargando la carta…</p>
+  </section>
+
+  <div class="navigation-shell">
+    <nav id="group-nav" class="group-nav" aria-label="Secciones principales"></nav>
+    <nav id="category-nav" class="category-nav" aria-label="Categorías de la sección"></nav>
+  </div>
+
+  <main id="menu-main" class="menu-main" tabindex="-1">
+    <div id="menu-content"></div>
+    <p id="empty-state" class="empty-state" role="status" hidden>No encontramos resultados. Probá con otro nombre o ingrediente.</p>
+  </main>
+
+  <footer id="reservas" class="site-footer">
+    <div class="footer-inner">
+      <p class="eyebrow">Te esperamos</p>
+      <h2>Reservas</h2>
+      <div class="locations">
+        <article class="location-card">
+          <p class="location-kicker">Parla</p>
+          <h3>Oeste</h3>
+          <p>Diag. Cervantes 357<br>Río Cuarto, Córdoba</p>
+          <div class="location-actions">
+            <a class="action action-primary" data-action="whatsapp" data-location="oeste" href="#">Reservar por WhatsApp</a>
+            <a class="action" data-action="call" data-location="oeste" href="#">Llamar</a>
+            <a class="action" data-action="maps" data-location="oeste" href="#" target="_blank" rel="noopener noreferrer">Cómo llegar</a>
+          </div>
+        </article>
+        <article class="location-card">
+          <p class="location-kicker">Parla</p>
+          <h3>Mugnaini</h3>
+          <p>Bv. Mugnaini 751<br>Río Cuarto, Córdoba</p>
+          <div class="location-actions">
+            <a class="action action-primary" data-action="whatsapp" data-location="mugnaini" href="#">Reservar por WhatsApp</a>
+            <a class="action" data-action="call" data-location="mugnaini" href="#">Llamar</a>
+            <a class="action" data-action="maps" data-location="mugnaini" href="#" target="_blank" rel="noopener noreferrer">Cómo llegar</a>
+          </div>
+        </article>
+      </div>
+      <a class="instagram-link" href="https://www.instagram.com/parlarestaurante/" target="_blank" rel="noopener noreferrer">
+        Instagram <span>@parlarestaurante</span>
+      </a>
+      <p class="footer-note">Los precios y la disponibilidad pueden cambiar.</p>
+    </div>
+  </footer>
+</body>
+</html>

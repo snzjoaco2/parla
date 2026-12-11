@@ -1,0 +1,217 @@
+grupo,categoria,subcategoria,nombre,descripcion,precio,nota_precio,etiquetas,mas_pedido,disponible,orden
+Desayunos y meriendas,Desayunos y meriendas,Rápido,Rápido,Jarrito con medialunas,4600,,,NO,SI,10
+Desayunos y meriendas,Desayunos y meriendas,Clásico,Clásico con medialunas,Café doble o infusión con 2 medialunas,5800,,,NO,SI,20
+Desayunos y meriendas,Desayunos y meriendas,Clásico,Clásico con tostadas,"Café doble o infusión, 2 tostadas, 2 dips (manteca, queso, mermelada y dulce de leche)",7600,,,NO,SI,30
+Desayunos y meriendas,Desayunos y meriendas,Light,Light,"Café doble o infusión, 2 tostadas de pan integral y 2 dips (manteca, queso, mermelada y dulce de leche)",7600,,,NO,SI,40
+Desayunos y meriendas,Desayunos y meriendas,Americano,Americano,"Café doble o infusión, 2 tostadas, huevo revuelto con jamón y queso",11200,,,NO,SI,50
+Desayunos y meriendas,Desayunos y meriendas,Keto,Keto,"Café con leche o té, pan nube, feta de jamón y queso, dip de queso crema",9500,,keto,NO,SI,60
+Desayunos y meriendas,Desayunos y meriendas,Proteico,Proteico,Bowl de yogurt cereales y frutas,9300,,,NO,SI,70
+Desayunos y meriendas,Desayunos y meriendas,Parla,Parla,Café doble o infusión y tostón de palta huevo y cherry,15100,,,NO,SI,80
+Desayunos y meriendas,Desayunos y meriendas,Infantil,Infantil,Chocolatada con 2 tostados de jamón y queso o cookie,7600,,,NO,SI,90
+Desayunos y meriendas,Desayunos y meriendas,Dip,Dip,"Manteca, queso, mermelada y dulce de leche",1500,,,NO,SI,100
+Desayunos y meriendas,Para acompañar,,Brownie de chocolate con almendras,,8500,,,NO,SI,10
+Desayunos y meriendas,Para acompañar,,Lemonies con frutos rojos,,9500,,,NO,SI,20
+Desayunos y meriendas,Para acompañar,,Mini tarta,De jueves a domingos,10500,,,NO,SI,30
+Desayunos y meriendas,Para acompañar,,Torta especial,De jueves a domingos,9500,,,NO,SI,40
+Desayunos y meriendas,Para acompañar,,Cookie,,4900,,,NO,SI,50
+Desayunos y meriendas,Para acompañar,,Alfajor de maicena (3),,3300,,,NO,SI,60
+Desayunos y meriendas,Para acompañar,,Criollo,,600,,,NO,SI,70
+Desayunos y meriendas,Para acompañar,,Medialuna,,1100,,,NO,SI,80
+Desayunos y meriendas,Para acompañar,,Croissant,,4000,,,NO,SI,90
+Desayunos y meriendas,Para acompañar,,Croissant de jamón y queso,,6800,,,NO,SI,100
+Desayunos y meriendas,Para acompañar,,Canasta de criollos (7),,3600,,,NO,SI,110
+Desayunos y meriendas,Para acompañar,,Tostada de pan casero (1),,1100,,,NO,SI,120
+Desayunos y meriendas,Para acompañar,,Dip / agregado de palta,,3000,,,NO,SI,130
+Desayunos y meriendas,Para acompañar,,Pan nube keto (1),,2500,,keto,NO,SI,140
+Desayunos y meriendas,Para acompañar,,Pan de almendras keto (1),,4500,,keto,NO,SI,150
+Desayunos y meriendas,Para acompañar,,Omelet de jamón y queso,,13500,,,NO,SI,160
+Desayunos y meriendas,Para acompañar,,Huevos revueltos con jamón y queso,,6000,,,NO,SI,170
+Desayunos y meriendas,Para acompañar,,Mix de frutas frescas,,3500,,,NO,SI,180
+Desayunos y meriendas,Para acompañar,,Mix de cereales,,2600,,,NO,SI,190
+Desayunos y meriendas,Para acompañar,,Jamón y queso (1 de cada una),,2500,,,NO,SI,200
+Desayunos y meriendas,Para acompañar,,Carletto tostado de miga con jamón y queso,,8500,,,NO,SI,210
+Desayunos y meriendas,Harinas alternativas,Rápido,Rápido,Jarrito con mix de galletas (3),8100,,harinas-alternativas,NO,SI,10
+Desayunos y meriendas,Harinas alternativas,Clásico,Clásico,"Café con leche o té con 2 tostadas de trigo sarraceno, harina de arroz y fécula de maíz, 2 dips (demora 20 min)",8400,,harinas-alternativas,NO,SI,20
+Desayunos y meriendas,Harinas alternativas,Infantil,Infantil,Chocolatada con cookies,8200,,harinas-alternativas,NO,SI,30
+Desayunos y meriendas,Cafetería,,Café / cortado / lágrima,,3900,,,NO,SI,10
+Desayunos y meriendas,Cafetería,,Café / jarrito cortado / lágrima,,4000,,,NO,SI,20
+Desayunos y meriendas,Cafetería,,Café doble / cortado / lágrima,,4200,,,NO,SI,30
+Desayunos y meriendas,Cafetería,,Té o mate cocido con leche,,4200,,,NO,SI,40
+Desayunos y meriendas,Cafetería,,Té o mate cocido,,4000,,,NO,SI,50
+Desayunos y meriendas,Cafetería,,Té Curate Alma,,4600,,,NO,SI,60
+Desayunos y meriendas,Cafetería,,Chocolatada,,4200,,,NO,SI,70
+Desayunos y meriendas,Cafetería,,Vaso de leche frío o caliente,,4200,,,NO,SI,80
+Desayunos y meriendas,Cafetería,,Submarino,,5300,,,NO,SI,90
+Desayunos y meriendas,Cafetería,,Capuccino,Café leche y chocolate rallado,5800,,,NO,SI,100
+Desayunos y meriendas,Cafetería,,Café irlandés,Café whisky crema y canela,6200,,,NO,SI,110
+Desayunos y meriendas,Cafetería,,Agregado de crema / leche vegetal,,900,,,NO,SI,120
+Desayunos y meriendas,Cafetería,,,Horario de cafetería: de 8:00 a 12:30 y de 16:00 a 20:30,,,,,SI,999
+Para comer,Entradas,,Antipasto italiano (para compartir),"Lomito ahumado, jamón crudo y mortadela con pistachos; queso reggianito, camembert y sfoglia de tomates secos; olivas, porotos encurtidos y paté de hígado; bastones de focaccia",32000,,,NO,SI,10
+Para comer,Entradas,Provoletas,Provoleta rellena,Con hilos de jamón crudo y pesto de albahaca,19000,,,NO,SI,20
+Para comer,Entradas,Provoletas,Provoleta napolitana,"Con salsa de tomate y chimi de albahaca y ajo (opcional)",17000,,,NO,SI,30
+Para comer,Entradas,,Dúo de bruschettas,"Langostinos, rúcula, tomates secos y aderezo cremoso; jamón crudo, rúcula, peras asadas y reducción de aceto",17000,,,NO,SI,40
+Para comer,Entradas,,Vitel toné,"Láminas de peceto con salsa de tonnata, alcaparras y huevo duro",17000,,,NO,SI,50
+Para comer,Empanadas,,Italiana,Cremoso de mejillones jengibre y lima,6500,,,NO,SI,10
+Para comer,Empanadas,,,"130 g de relleno por empanada.",,,,,SI,1
+Para comer,Empanadas,,Porteña,Entrecot cortado a cuchillo cebolla y verdeo,6500,,,NO,SI,20
+Para comer,Empanadas,,Manduca,Mozzarella portobellos y verdeo,5500,,,NO,SI,30
+Para comer,Empanadas,,Caprese,Mozzarella tomate y pesto de albahaca,5000,,,NO,SI,40
+Para comer,Empanadas,,Popolo,Mozzarella y jamón cocido,5000,,,NO,SI,50
+Para comer,Entrepanes,,Ciabatta de lomo,"Pan italiano con tiras de lomo, cebolla, pimientos asados, mozzarella y papas crujientes",18000,,,NO,SI,10
+Para comer,Entrepanes,,Focaccia de jamón crudo,"Pan plano con hierbas, jamón crudo, queso crema, rúcula y tomates asados",16000,,,NO,SI,20
+Para comer,Entrepanes,,Focaccia de hongos,"Pan plano, portobellos y tomates cherry confitados y mozzarella fundida",16000,,,NO,SI,30
+Para comer,Insalate,,Amoratta,"Langostinos, palta, hojas verdes, tomates secos, parmesano y aderezo cremoso",23000,,,NO,SI,10
+Para comer,Insalate,,Cesare pollo,"Mezcla de lechugas, parmesano, croutones y aderezo especial",18000,,,NO,SI,20
+Para comer,Insalate,,Cesare langostinos,"Mezcla de lechugas, parmesano, croutones y aderezo especial",23000,,,NO,SI,30
+Para comer,Insalate,,Mediterránea,"Hojas verdes, jamón crudo, lonjas de queso, tomates cherry y olivas",18000,,,NO,SI,40
+Para comer,Insalate,,Citadina,"Rúcula, peras asadas, camembert y almendras tostadas con reducción de miel y aceto",18000,,,NO,SI,50
+Para comer,Insalate,,Italiana vegana,"Tomate seco, hojas verdes, tomate cherry, hummus de garbanzos, olivas negras y cebolla morada",16000,,vegano,NO,SI,60
+Para comer,Piadina (unidad),,Piadina Caprese,"Queso mozzarella, tomate, albahaca y aceite de oliva",13000,unidad,,NO,SI,10
+Para comer,Piadina (unidad),,Agregado de jamón crudo,,3000,,,NO,SI,20
+Para comer,Piadina (unidad),,Piadina Emblema,"Peceto, lechuga, huevo duro y salsa vitel toné",18000,unidad,,NO,SI,30
+Para comer,Piadina (unidad),,,"Masa de trigo de la región de Emilia Romagna",,,,,SI,5
+Platos y pastas,Platos principales,,Trucha salmonada grillada,"Con crema suave de limón y vegetales asados",31000,,,NO,SI,10
+Platos y pastas,Platos principales,,Entrecot grillado,"Con chutney de tomates, albahaca fresca acompañado de puré rústico",29000,,,NO,SI,20
+Platos y pastas,Platos principales,,Pollo alla siciliana,"Con tomate fresco, alcaparras y olivas con ensalada caprese y rúcula",26000,,,NO,SI,30
+Platos y pastas,Platos principales,,Bondiola,"Con reducción de oporto y manzanas con cremoso de cabutia asada",27000,,,NO,SI,40
+Platos y pastas,Platos principales,,,"Las guarniciones pueden intercambiarse. Otras guarniciones: arroz cremoso, puré de papas o mixto.",,,,,SI,999
+Platos y pastas,Pasta especiales y arroces,,Risotto ai funghi,"Arroz carnaroli cremoso con portobellos frescos y parmesanos",24000,,,NO,SI,10
+Platos y pastas,Pasta especiales y arroces,,Risotto frutti di mare,Con mejillones berberechos y langostinos,27000,,,NO,SI,20
+Platos y pastas,Pasta especiales y arroces,,Lasagna tradicional al forno,"Carne, espinacas, jamón y mozzarella con bolognesa",23000,,,NO,SI,30
+Platos y pastas,Pasta especiales y arroces,,Canelones de pollo y champiñones,Con bechamel suave y provolone gratinado,23000,,,NO,SI,40
+Platos y pastas,Pasta especiales y arroces,,Cintas verdes alla puttanesca,"Tomate, anchoas, alcaparras, olivas negras y un toque de peperoncino",21000,,,NO,SI,50
+Platos y pastas,Pasta especiales y arroces,,Agnolotti de cabutia asada,"Almendras tostadas y provolone con crema suave de albahaca",22000,,,NO,SI,60
+Platos y pastas,Pasta especiales y arroces,,Sorrentinos de cordero braseado,Con salsa de hongos,25000,,,NO,SI,70
+Platos y pastas,Pasta especiales y arroces,,Tagliatelle al nero con langostinos,Con lima y jengibre,28600,,,NO,SI,80
+Platos y pastas,Pasta especiales y arroces,,Agnolotti de carne braseada,Con manteca de hierbas y parmesano,23000,,,NO,SI,90
+Platos y pastas,Pasta especiales y arroces,,Malfatti de trucha,Con crema ligera de bagna cauda,26000,,,NO,SI,100
+Platos y pastas,Pasta especiales y arroces,,Sorrentinos de jamón y queso,Con salsa pomodoro y albahaca fresca,22000,,,NO,SI,110
+Platos y pastas,Pasta especiales y arroces,,Lasagna de vegetales de estación,"Berenjena, zucchini, zapallo con fileto bechamel",20000,,,NO,SI,120
+Platos y pastas,Pastas clásicas,,Tagliatelle frescos,,13500,,,NO,SI,10
+Platos y pastas,Pastas clásicas,,,"Incluye salsa a elección: salsa fileto, crema o mixta.",,,,,SI,5
+Platos y pastas,Pastas clásicas,,Gnocchi de papa caseros,,13500,,,NO,SI,20
+Platos y pastas,Pastas clásicas,,Ravioli de pollo y vegetales,,18000,,,NO,SI,30
+Platos y pastas,Pastas clásicas,,Tallarines de harinas alternativas,,16000,,harinas-alternativas,NO,SI,40
+Platos y pastas,Pastas clásicas,Salsas especiales,Bolognesa,,4000,adicional,,NO,SI,50
+Platos y pastas,Pastas clásicas,Salsas especiales,Pesto,,4000,adicional,,NO,SI,51
+Platos y pastas,Pastas clásicas,Salsas especiales,Suave de albahaca,,4000,adicional,,NO,SI,52
+Platos y pastas,Pastas clásicas,Salsas especiales,Salsa di funghi,,9000,adicional,,NO,SI,53
+Platos y pastas,Pastas clásicas,Salsas especiales,Frutti di mare,,9000,adicional,,NO,SI,54
+Platos y pastas,Pastas clásicas,Salsas especiales,Gratinado,,4000,adicional,,NO,SI,55
+Platos y pastas,Infantil (menores de 12 años),,Mini gnocchi o mini tagliatelle,"Incluye salsa fileto, crema o mixta",11000,,,NO,SI,10
+Platos y pastas,Infantil (menores de 12 años),,Mini ravioles,"Con salsa fileto, crema o mixta",13000,,,NO,SI,20
+Platos y pastas,Infantil (menores de 12 años),,Tiritas de pollo con puré,,13000,,,NO,SI,30
+Platos y pastas,Infantil (menores de 12 años),,,"Medio plato: 70% del valor del plato. Plato compartido: $5.000. Adicional dip del día y panera: $3.000",,,,,SI,999
+Pizzas,Clásicas,,Mozzarella,"Salsa de tomates, mozzarella y olivas verdes",19000,,,NO,SI,10
+Pizzas,Clásicas,,Nápola,"Salsa de tomates, mozzarella, reggianito, tomate fresco y ajo",20000,,,NO,SI,20
+Pizzas,Clásicas,,Basil,"Salsa de tomates, mozzarella y pesto de albahaca",19000,,,NO,SI,30
+Pizzas,Clásicas,,Fugazzeta bianca,"Mozzarella, reggianito y cebolla blanqueada",18000,,,NO,SI,40
+Pizzas,Clásicas,,Fugazzeta rossa,"Salsa de tomates, mozzarella, reggianito y cebolla blanqueada",19000,,,NO,SI,50
+Pizzas,Clásicas,,Especial,"Salsa de tomates, mozzarella, jamón cocido y morrones asados",22000,,,NO,SI,60
+Pizzas,Clásicas,,Adicional doble queso,,5000,adicional,,NO,SI,70
+Pizzas,Gourmets,,Frutti di mare,"Salsa de tomates, mozzarella, escabeches de mejillones, berberechos y langostinos salteados con verdeo",28000,,,NO,SI,10
+Pizzas,Gourmets,,Siamo fuori,"Salsa de tomates, mozzarella y vegetales al wok",21000,,,NO,SI,20
+Pizzas,Gourmets,,Mortadella,"Salsa de tomates, mozzarella, mortadela con pistacho y rúcula",22000,,,NO,SI,30
+Pizzas,Gourmets,,Confit de portobellos y cherry,"Salsa de tomates, mozzarella, tomates cherry y portobellos confitados",22000,,,NO,SI,40
+Pizzas,Gourmets,,Langostino diavolo,"Salsa de tomates, langostinos salteados con manteca, páprika y rúcula",28000,,,NO,SI,50
+Pizzas,Pizzas rellenas,,Fugazzeta (grande),"Doble masa con 500 g de mozzarella, provolone, reggianito y 400 g de cebolla dorada al horno",29000,,,NO,SI,10
+Pizzas,Pizzas rellenas,,Fugazzeta napolitana,"Doble masa con 500 g de mozzarella, provolone, tomate fresco y 400 g de cebolla dorada al horno",34000,,,NO,SI,20
+Pizzas,Pizzas rellenas,,Fugazzeta con jamón,"Doble masa con 500 g de mozzarella, provolone, jamón cocido y 400 g de cebolla dorada al horno",34000,,,NO,SI,30
+Pizzas,Pizzas rellenas,,,Demora: 30 min,,,,,SI,999
+Pizzas,Preferidas,,Rúcula y queso,"Salsa de tomates, mozzarella, hojas de rúcula y gruyere",24000,,,NO,SI,10
+Pizzas,Preferidas,,Rúcula y jamón crudo,"Salsa de tomates, mozzarella, hojas de rúcula, jamón crudo y gruyere",26000,,,NO,SI,20
+Pizzas,Preferidas,,Calabresa,"Salsa de tomates, mozzarella y calabresa",23000,,,NO,SI,30
+Pizzas,Preferidas,,Fugazzeta azurro,"Salsa de tomate, mozzarella, queso azul y cebolla blanqueada",21000,,,NO,SI,40
+Pizzas,Preferidas,,Provolone y hongos,"Salsa de tomates, mozzarella, provolone y portobellos frescos",24000,,,NO,SI,50
+Pizzas,Preferidas,,Panceta y verdeo,"Salsa de tomates, mozzarella y panceta ahumada con verdeo salteado al oliva",23000,,,NO,SI,60
+Pizzas,Preferidas,,Triquessa,"Salsa de tomates, mozzarella, gruyere, provolone y olivas negras",22000,,,NO,SI,70
+Pizzas,Preferidas,,Zio Carry,"Salsa de tomates, mozzarella, jamón, palmitos, pimientos asados al rescoldo, olivas negras y salsa golf (opcional huevo duro)",24000,,,NO,SI,80
+Pizzas,Preferidas,,Blas Armando,"Salsa de tomates, mozzarella, tiras de panceta ahumada y huevos frescos al horno",25000,,,NO,SI,90
+Pizzas,Preferidas,,Brasilera,"Salsa de tomates, mozzarella, jamón, ananá y azúcar negra",24000,,,NO,SI,100
+Pizzas,Preferidas,,Azurro,"Salsa de tomates, mozzarella, queso azul y praliné de frutos secos",24000,,,NO,SI,110
+Pizzas,Preferidas,,Anchorena,"Salsa de tomates, mozzarella y filetes de anchoas",20000,,,NO,SI,120
+Pizzas,Preferidas,,Pizzurla picante,"Salsa de tomates, mozzarella, embutido español Pamplona y ají picante",23000,,,NO,SI,130
+Pizzas,Pizzetas harinas alternativas,,"Mix de harina de arroz, mandioca, almidón de maíz y sarraceno","Salsa de tomates, mozzarella y olivas verdes",12000,,harinas-alternativas,NO,SI,10
+Pizzas,Pizzetas harinas alternativas,,Pan nube keto,"Salsa de tomates, mozzarella y olivas verdes",9000,,"keto;harinas-alternativas",NO,SI,20
+Pizzas,Pizzetas harinas alternativas,Adicionales,Cebolla blanqueada,,2500,c/d,,NO,SI,30
+Pizzas,Pizzetas harinas alternativas,Adicionales,Pesto de albahaca,,2500,c/d,,NO,SI,31
+Pizzas,Pizzetas harinas alternativas,Adicionales,Tomate fresco,,2500,c/d,,NO,SI,32
+Pizzas,Pizzetas harinas alternativas,Adicionales,Langostinos,,4500,c/d,,NO,SI,33
+Pizzas,Pizzetas harinas alternativas,Adicionales,Frutti di mare,,4500,c/d,,NO,SI,34
+Pizzas,Pizzetas harinas alternativas,Adicionales,Provolone,,3500,c/d,,NO,SI,35
+Pizzas,Pizzetas harinas alternativas,Adicionales,Hongos,,3500,c/d,,NO,SI,36
+Pizzas,Pizzetas harinas alternativas,Adicionales,Triquessa,,3500,c/d,,NO,SI,37
+Pizzas,Pizzetas harinas alternativas,Adicionales,Rúcula y queso gruyere,,3500,c/d,,NO,SI,38
+Pizzas,Pizzetas harinas alternativas,Adicionales,Rúcula y jamón crudo,,3500,c/d,,NO,SI,39
+Pizzas,Clásicas,,,"Nuestras pizzas son elaboradas con una mezcla de harinas y con un mínimo de 48 hs de leudado natural, lo que hace una masa más sana y liviana.",,,,,SI,1
+Postres,Postres,,Cannoli con crema suave,"Crema de pistachos, con frutos secos y frutos rojos",13000,,,NO,SI,10
+Postres,Postres,,Tiramisú fatto in casa,Con chocolate amargo y toque de Borghetti,12000,,,NO,SI,20
+Postres,Postres,,Semifreddo de Baileys,Con praliné de frutos secos y ganache de chocolate,12000,,,NO,SI,30
+Postres,Postres,,Cheesecake al estilo New York,Horneado con frutos rojos y ralladura de limón,12000,,,NO,SI,40
+Postres,Postres,,Mousse al cioccolato,Con praliné de frutos secos y cítricos confitados,12000,,,NO,SI,50
+Postres,Postres,,Queso y dulce,,9000,,,NO,SI,60
+Postres,Postres,,Flan casero,Con dulce de leche y crema,9000,,,NO,SI,70
+Postres,Postres,,Insalata di frutta,,9000,,,NO,SI,80
+Postres,Postres,,Helado,"Chocolate, dulce de leche, limón y mascarpone",9000,,,NO,SI,90
+Bebidas,Bebidas,,Gaseosas 500 cc,"Pepsi, Pepsi Black, Mirinda, 7up",4800,,,NO,SI,10
+Bebidas,Bebidas,,Gaseosas 269 cc,"Paso de los Toros pomelo / tónica",4500,,,NO,SI,20
+Bebidas,Bebidas,,Eco de los Andes con o sin gas 500 cc,,4800,,,NO,SI,30
+Bebidas,Bebidas,,Jugo de naranja exprimido natural,,5500,,,NO,SI,40
+Bebidas,Bebidas,,Limonada 1 lt,"Limón, menta, jengibre",8500,,,NO,SI,50
+Bebidas,Bebidas,,Limonada 500 cc,"Limón, menta, jengibre",4800,,,NO,SI,60
+Bebidas,Cervezas,,Stella Artois chopp 500 cc,,7000,,,NO,SI,10
+Bebidas,Cervezas,,Stella Artois chopp 330 cc,,4500,,,NO,SI,20
+Bebidas,Cervezas,,Stella LT,,14000,,,NO,SI,30
+Bebidas,Cervezas,,Andes Origen LT,,12000,,,NO,SI,40
+Bebidas,Cervezas,,Corona 710 cc,,12000,,,NO,SI,50
+Bebidas,Cervezas,,Stella Artois 473 cc,,6500,,,NO,SI,60
+Bebidas,Cervezas,,Andes Origen 473 cc,,6000,,,NO,SI,70
+Bebidas,Cervezas,,Corona 330 cc,,7000,,,NO,SI,80
+Bebidas,Cervezas,,Corona 330 cc o Stella 330 cc sin alcohol,,7500,,,NO,SI,90
+Bebidas,Vinos blancos,,Las Perdices Riesling,,30000,,,NO,SI,10
+Bebidas,Vinos blancos,,Las Perdices Torrontés,,20000,,,NO,SI,20
+Bebidas,Vinos blancos,,Las Perdices Torrontés Dulce,,20000,,,NO,SI,30
+Bebidas,Vinos blancos,,Emilia Dulce Natural,,19000,,,NO,SI,40
+Bebidas,Vinos blancos,,Partridge Chardonnay Viognier,,16000,,,NO,SI,50
+Bebidas,Vinos blancos,,Las Perdices Sauvignon Blanc,,20000,,,NO,SI,60
+Bebidas,Vinos blancos,,Killka Sauvignon Blanc,,19000,,,NO,SI,70
+Bebidas,Vinos blancos,,Partridge Chardonnay,,16000,,,NO,SI,80
+Bebidas,Vinos blancos,,Copa de vino Perdices Chardonnay,,6000,copa,,NO,SI,90
+Bebidas,Vinos rosados,,HJ Fabre Malbec Rosé,,22000,,,NO,SI,10
+Bebidas,Vinos rosados,,Partridge Malbec rosado dulce,,16000,,,NO,SI,20
+Bebidas,Vinos rosados,,Salentein Rosé,,32000,,,NO,SI,30
+Bebidas,Vinos tintos,,Ala Colorada Cabernet Franc,,30000,,,NO,SI,10
+Bebidas,Vinos tintos,,Las Perdices Reserva Malbec,,25000,,,NO,SI,20
+Bebidas,Vinos tintos,,Las Perdices Malbec,,20000,,,NO,SI,30
+Bebidas,Vinos tintos,,Las Perdices Cabernet Sauvignon,,20000,,,NO,SI,40
+Bebidas,Vinos tintos,,Las Perdices Red Blend,,20000,,,NO,SI,50
+Bebidas,Vinos tintos,,Emilia Malbec,,19000,,,NO,SI,60
+Bebidas,Vinos tintos,,Killka Malbec,,19000,,,NO,SI,70
+Bebidas,Vinos tintos,,Partridge Malbec,,16000,,,NO,SI,80
+Bebidas,Vinos tintos,,Copa de vino Las Perdices Malbec,,6000,copa,,NO,SI,90
+Bebidas,Espumantes,,Baron B,,49500,,,NO,SI,10
+Bebidas,Espumantes,,Chandon Extra Brut,,38000,,,NO,SI,20
+Bebidas,Espumantes,,Nieto Senetiner Brut Nature,,28000,,,NO,SI,30
+Bebidas,Espumantes,,Las Perdices Brut Nature,,28000,,,NO,SI,40
+Bebidas,Espumantes,,Callia Extra Brut,,20000,,,NO,SI,50
+Bebidas,Whisky y licores,,Grappa Candolini,,11000,,,NO,SI,10
+Bebidas,Whisky y licores,,Johnny Walker Black Label,,14500,,,NO,SI,20
+Bebidas,Whisky y licores,,Johnny Walker Red Label,,11500,,,NO,SI,30
+Bebidas,Whisky y licores,,Baileys,,12000,,,NO,SI,40
+Bebidas,Whisky y licores,,Dip de queso saborizado,,8000,adicional,,NO,SI,50
+Bebidas,Whisky y licores,,Dip de maní,,1000,adicional,,NO,SI,60
+Bebidas,Whisky y licores,,Dip de aceitunas,,4000,adicional,,NO,SI,70
+Cocteles clásicos,Cocteles clásicos,,Fernet Branca con cola,,8500,,,NO,SI,10
+Cocteles clásicos,Cocteles clásicos,,Fernet Branca medida,,5000,,,NO,SI,20
+Cocteles clásicos,Cocteles clásicos,,Fernet Brancamenta,"Ricetta italiana y soda",8500,,,NO,SI,30
+Cocteles clásicos,Cocteles clásicos,,Carpano Orange,"Vermut Carpano rosso, soda y rodaja de naranja",8500,,,NO,SI,40
+Cocteles clásicos,Cocteles clásicos,,Carpano Bianco Tonic,"Vermut Carpano blanco, agua tónica y rodaja de limón",8500,,,NO,SI,50
+Cocteles clásicos,Cocteles clásicos,,Blu Negroni,"Gin Spirito Blu, vermut Carpano rosso, Campari y rodaja de naranja",9500,,,NO,SI,60
+Cocteles clásicos,Cocteles clásicos,,Negroni Perfetto,"Vermut Antica Formula, Campari, gin Bombay y rodaja de naranja",14500,,,NO,SI,70
+Cocteles clásicos,Cocteles clásicos,,Aperol Spritz,"Aperol, espumante extra brut, soda y rodaja de naranja",9500,,,NO,SI,80
+Cocteles clásicos,Cocteles clásicos,,Campari Orange,"Campari, jugo de naranja y rodaja de naranja",8500,,,NO,SI,90
+Cocteles clásicos,Cocteles clásicos,,Campari Tonic,"Campari, agua tónica y rodaja de limón",8500,,,NO,SI,100
+Cocteles clásicos,Cocteles clásicos,,Mimosa (espumante),Mimosa con jugo de naranja,8500,,,NO,SI,110
+Cocteles clásicos,Cocteles clásicos,,Gin Spirito Blu,Con agua tónica,8500,,,NO,SI,120
+Cocteles clásicos,Cocteles clásicos,,Gin Tonic Beefeater,Con agua tónica,9800,,,NO,SI,130
+Cocteles clásicos,Cocteles clásicos,,Gin Tonic Bombay,Con agua tónica,12000,,,NO,SI,140
